@@ -1,0 +1,6 @@
+Metadata-Version: 2.1
+Name: MultiScaleTemporalDeformableAttention
+Version: 1.0
+Summary: PyTorch Wrapper for CUDA Functions of Multi-Scale Temporal Deformable Attention
+Home-page: https://github.com/Dotori-HJ/DiGIT
+Author: Ho-Joong Kim

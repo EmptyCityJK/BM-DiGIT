@@ -1,0 +1,122 @@
+{
+  "iou_0.3": {
+    "ap_a": {
+      "BaseballPitch": 0.6963138075561113,
+      "BasketballDunk": 0.9719708149535548,
+      "Billiards": 0.7106493699569165,
+      "CleanAndJerk": 0.9167144165261649,
+      "CliffDiving": 0.9411533334317355,
+      "CricketBowling": 0.8202609273955954,
+      "CricketShot": 0.8013530064957484,
+      "Diving": 0.9548360598165938,
+      "FrisbeeCatch": 0.6165239517971158,
+      "GolfSwing": 0.8979176301011081,
+      "HammerThrow": 0.9776188979295846,
+      "HighJump": 0.9708409164330103,
+      "JavelinThrow": 0.9584900843417898,
+      "LongJump": 0.9911720176055379,
+      "PoleVault": 0.9773448229895735,
+      "Shotput": 0.8792441085715111,
+      "SoccerPenalty": 0.804193150943737,
+      "TennisSwing": 0.8516861065178403,
+      "ThrowDiscus": 0.9489118629820787,
+      "VolleyballSpiking": 0.7589152595779962
+    }
+  },
+  "iou_0.4": {
+    "ap_a": {
+      "BaseballPitch": 0.6723047178021614,
+      "BasketballDunk": 0.9569994711757077,
+      "Billiards": 0.5283354451982838,
+      "CleanAndJerk": 0.9124924627502884,
+      "CliffDiving": 0.9165907688210544,
+      "CricketBowling": 0.7874263560472161,
+      "CricketShot": 0.7083224272170692,
+      "Diving": 0.9394238437929001,
+      "FrisbeeCatch": 0.4997624116126509,
+      "GolfSwing": 0.8789325538429759,
+      "HammerThrow": 0.9684550955175584,
+      "HighJump": 0.9652753977890334,
+      "JavelinThrow": 0.9354134887926229,
+      "LongJump": 0.9911720176055379,
+      "PoleVault": 0.9723336072028792,
+      "Shotput": 0.8417994680744315,
+      "SoccerPenalty": 0.804193150943737,
+      "TennisSwing": 0.7721531638124632,
+      "ThrowDiscus": 0.9410589435437935,
+      "VolleyballSpiking": 0.67520875379248
+    }
+  },
+  "iou_0.5": {
+    "ap_a": {
+      "BaseballPitch": 0.661901833615963,
+      "BasketballDunk": 0.900152381918617,
+      "Billiards": 0.3314479135756362,
+      "CleanAndJerk": 0.8460618019516465,
+      "CliffDiving": 0.8851993932459739,
+      "CricketBowling": 0.7637578371581841,
+      "CricketShot": 0.5807622106947741,
+      "Diving": 0.9222611505804088,
+      "FrisbeeCatch": 0.3360604768764338,
+      "GolfSwing": 0.8672219644738043,
+      "HammerThrow": 0.9221586718584007,
+      "HighJump": 0.9535152969987529,
+      "JavelinThrow": 0.9166192201533448,
+      "LongJump": 0.9911720176055379,
+      "PoleVault": 0.9479230464716499,
+      "Shotput": 0.7459786099597544,
+      "SoccerPenalty": 0.6971129153376031,
+      "TennisSwing": 0.6017619551203164,
+      "ThrowDiscus": 0.9304366214646701,
+      "VolleyballSpiking": 0.4665158255013975
+    }
+  },
+  "iou_0.6": {
+    "ap_a": {
+      "BaseballPitch": 0.6039495792433499,
+      "BasketballDunk": 0.7884940092040782,
+      "Billiards": 0.18036797273935706,
+      "CleanAndJerk": 0.7843644359659252,
+      "CliffDiving": 0.8291863416741216,
+      "CricketBowling": 0.6605150800599331,
+      "CricketShot": 0.40126189701898823,
+      "Diving": 0.8843093296105554,
+      "FrisbeeCatch": 0.28656682466720884,
+      "GolfSwing": 0.5244373316539962,
+      "HammerThrow": 0.8748696874731721,
+      "HighJump": 0.9154139132377312,
+      "JavelinThrow": 0.8341791018917658,
+      "LongJump": 0.9797723346606473,
+      "PoleVault": 0.8852840755622514,
+      "Shotput": 0.6622434103177135,
+      "SoccerPenalty": 0.5674669053640294,
+      "TennisSwing": 0.40589627941623097,
+      "ThrowDiscus": 0.8897586716646403,
+      "VolleyballSpiking": 0.2573766137407108
+    }
+  },
+  "iou_0.7": {
+    "ap_a": {
+      "BaseballPitch": 0.4523610570834786,
+      "BasketballDunk": 0.5711323274386602,
+      "Billiards": 0.07429768869388531,
+      "CleanAndJerk": 0.634524675741843,
+      "CliffDiving": 0.7620617545093662,
+      "CricketBowling": 0.3743138298728851,
+      "CricketShot": 0.2023646772974888,
+      "Diving": 0.8028699205025103,
+      "FrisbeeCatch": 0.21349908107913082,
+      "GolfSwing": 0.3648778077323409,
+      "HammerThrow": 0.7849004365176395,
+      "HighJump": 0.806111694246207,
+      "JavelinThrow": 0.6895775835968891,
+      "LongJump": 0.8791050427817099,
+      "PoleVault": 0.783116275904272,
+      "Shotput": 0.5715151234617275,
+      "SoccerPenalty": 0.3575100371131278,
+      "TennisSwing": 0.1677632891050864,
+      "ThrowDiscus": 0.8002573942314186,
+      "VolleyballSpiking": 0.13978346312133658
+    }
+  }
+}

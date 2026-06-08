@@ -1,0 +1,118 @@
+{
+  "DiGIT (baseline)": {
+    "config": "config/digit/internvideo2/thumos14.py",
+    "ckpt": "logs/thumos14-digit/checkpoint_best_ema.pth",
+    "params": {
+      "total": 192499251,
+      "trainable": 192499251,
+      "groups": {
+        "input_proj/backbone": 4917248,
+        "pos_embed": 0,
+        "pre_mamba": 0,
+        "encoder": 157596160,
+        "decoder": 29445145,
+        "heads/other": 540698
+      }
+    },
+    "per_T": {
+      "100": {
+        "flops_enc": 15730176000.0,
+        "lat_enc_mean": 4.490475803613663,
+        "lat_enc_std": 0.600329309633563,
+        "lat_full_mean": 31.95120625197887,
+        "lat_full_std": 1.522593878364404,
+        "peak_mem_mib": 795.1455078125
+      },
+      "200": {
+        "flops_enc": 31460352000.0,
+        "lat_enc_mean": 4.152756854891777,
+        "lat_enc_std": 0.3410759694586703,
+        "lat_full_mean": 32.365571558475494,
+        "lat_full_std": 1.3086783918556797,
+        "peak_mem_mib": 804.330078125
+      },
+      "400": {
+        "flops_enc": 62920704000.0,
+        "lat_enc_mean": 5.10364830493927,
+        "lat_enc_std": 0.18758591369947294,
+        "lat_full_mean": 32.38748498260975,
+        "lat_full_std": 0.9688046335252006,
+        "peak_mem_mib": 827.6240234375
+      },
+      "800": {
+        "flops_enc": 125841408000.0,
+        "lat_enc_mean": 7.13443748652935,
+        "lat_enc_std": 0.1362402561764426,
+        "lat_full_mean": 34.62214916944504,
+        "lat_full_std": 1.4310147733786336,
+        "peak_mem_mib": 860.1591796875
+      },
+      "1600": {
+        "flops_enc": 251682816000.0,
+        "lat_enc_mean": 11.735866218805313,
+        "lat_enc_std": 0.1588617253704428,
+        "lat_full_mean": 39.498751908540726,
+        "lat_full_std": 0.9366905829272782,
+        "peak_mem_mib": 886.13623046875
+      }
+    }
+  },
+  "PreBiMamba-DiGIT (ours)": {
+    "config": "config/digit/internvideo2/thumos14_prebimamba.py",
+    "ckpt": "logs/thumos14-bm-digit/checkpoint_best_ema.pth",
+    "params": {
+      "total": 196331411,
+      "trainable": 196331411,
+      "groups": {
+        "input_proj/backbone": 4917248,
+        "pos_embed": 0,
+        "pre_mamba": 3832160,
+        "encoder": 157596160,
+        "decoder": 29445145,
+        "heads/other": 540698
+      }
+    },
+    "per_T": {
+      "100": {
+        "flops_enc": 16288965712.0,
+        "lat_enc_mean": 8.553835824131966,
+        "lat_enc_std": 0.5541384007564129,
+        "lat_full_mean": 37.741305232048035,
+        "lat_full_std": 1.1536515712157145,
+        "peak_mem_mib": 808.7431640625
+      },
+      "200": {
+        "flops_enc": 32578810776.0,
+        "lat_enc_mean": 8.41471143066883,
+        "lat_enc_std": 0.3415452722606562,
+        "lat_full_mean": 37.63896182179451,
+        "lat_full_std": 2.731492731438112,
+        "peak_mem_mib": 818.123046875
+      },
+      "400": {
+        "flops_enc": 64880760872.0,
+        "lat_enc_mean": 9.074577912688255,
+        "lat_enc_std": 0.3877559883494091,
+        "lat_full_mean": 38.22198003530502,
+        "lat_full_std": 1.5726311853514852,
+        "peak_mem_mib": 841.1279296875
+      },
+      "800": {
+        "flops_enc": 129491778064.0,
+        "lat_enc_mean": 10.931685864925385,
+        "lat_enc_std": 0.6045020439581746,
+        "lat_full_mean": 39.84650023281574,
+        "lat_full_std": 0.6543040792861026,
+        "peak_mem_mib": 875.6865234375
+      },
+      "1600": {
+        "flops_enc": 258742140448.0,
+        "lat_enc_mean": 15.429368689656258,
+        "lat_enc_std": 0.2001168612075489,
+        "lat_full_mean": 45.36597818136215,
+        "lat_full_std": 2.105465201561112,
+        "peak_mem_mib": 903.85107421875
+      }
+    }
+  }
+}

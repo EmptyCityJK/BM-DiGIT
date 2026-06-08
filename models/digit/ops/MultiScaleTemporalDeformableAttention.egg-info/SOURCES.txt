@@ -1,0 +1,10 @@
+setup.py
+/root/autodl-tmp/DiGIT/models/digit/ops/src/vision.cpp
+/root/autodl-tmp/DiGIT/models/digit/ops/src/cpu/ms_deform_attn_cpu.cpp
+/root/autodl-tmp/DiGIT/models/digit/ops/src/cuda/ms_deform_attn_cuda.cu
+MultiScaleTemporalDeformableAttention.egg-info/PKG-INFO
+MultiScaleTemporalDeformableAttention.egg-info/SOURCES.txt
+MultiScaleTemporalDeformableAttention.egg-info/dependency_links.txt
+MultiScaleTemporalDeformableAttention.egg-info/top_level.txt
+functions/__init__.py
+functions/ms_deform_attn_func.py

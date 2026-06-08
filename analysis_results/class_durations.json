@@ -1,0 +1,230 @@
+{
+  "subset": null,
+  "threshold": 5.0,
+  "per_class": {
+    "CricketShot": {
+      "count": 351,
+      "mean": 1.434,
+      "median": 1.1,
+      "min": 0.2,
+      "max": 14.8,
+      "p25": 0.8,
+      "p75": 1.65,
+      "total": 503.2
+    },
+    "CricketBowling": {
+      "count": 316,
+      "mean": 1.739,
+      "median": 1.2,
+      "min": 0.3,
+      "max": 13.2,
+      "p25": 0.9,
+      "p75": 2.0,
+      "total": 549.4
+    },
+    "BasketballDunk": {
+      "count": 791,
+      "mean": 1.804,
+      "median": 1.5,
+      "min": 0.3,
+      "max": 7.7,
+      "p25": 1.1,
+      "p75": 2.2,
+      "total": 1426.8
+    },
+    "TennisSwing": {
+      "count": 210,
+      "mean": 2.173,
+      "median": 1.5,
+      "min": 0.2,
+      "max": 26.8,
+      "p25": 1.1,
+      "p75": 2.275,
+      "total": 456.4
+    },
+    "VolleyballSpiking": {
+      "count": 266,
+      "mean": 2.596,
+      "median": 1.7,
+      "min": 0.3,
+      "max": 38.5,
+      "p25": 1.1,
+      "p75": 2.5,
+      "total": 690.5
+    },
+    "Billiards": {
+      "count": 187,
+      "mean": 2.733,
+      "median": 2.2,
+      "min": 0.4,
+      "max": 9.5,
+      "p25": 1.25,
+      "p75": 3.85,
+      "total": 511.0
+    },
+    "FrisbeeCatch": {
+      "count": 151,
+      "mean": 2.972,
+      "median": 2.3,
+      "min": 0.5,
+      "max": 14.6,
+      "p25": 1.4,
+      "p75": 3.3,
+      "total": 448.8
+    },
+    "Diving": {
+      "count": 887,
+      "mean": 3.053,
+      "median": 2.5,
+      "min": 0.2,
+      "max": 19.5,
+      "p25": 1.9,
+      "p75": 3.45,
+      "total": 2708.0
+    },
+    "BaseballPitch": {
+      "count": 71,
+      "mean": 3.113,
+      "median": 3.0,
+      "min": 0.9,
+      "max": 7.8,
+      "p25": 2.1,
+      "p75": 4.0,
+      "total": 221.0
+    },
+    "CliffDiving": {
+      "count": 360,
+      "mean": 3.116,
+      "median": 2.7,
+      "min": 0.2,
+      "max": 19.5,
+      "p25": 1.9,
+      "p75": 3.525,
+      "total": 1121.7
+    },
+    "SoccerPenalty": {
+      "count": 114,
+      "mean": 3.147,
+      "median": 2.9,
+      "min": 0.5,
+      "max": 10.0,
+      "p25": 2.1,
+      "p75": 3.775,
+      "total": 358.8
+    },
+    "ThrowDiscus": {
+      "count": 208,
+      "mean": 5.039,
+      "median": 4.25,
+      "min": 0.4,
+      "max": 98.2,
+      "p25": 2.2,
+      "p75": 6.3,
+      "total": 1048.1
+    },
+    "HighJump": {
+      "count": 406,
+      "mean": 5.071,
+      "median": 4.5,
+      "min": 0.7,
+      "max": 46.3,
+      "p25": 3.225,
+      "p75": 5.9,
+      "total": 2058.7
+    },
+    "Shotput": {
+      "count": 214,
+      "mean": 5.495,
+      "median": 4.65,
+      "min": 0.4,
+      "max": 19.3,
+      "p25": 2.7,
+      "p75": 7.125,
+      "total": 1176.0
+    },
+    "JavelinThrow": {
+      "count": 361,
+      "mean": 6.596,
+      "median": 6.3,
+      "min": 1.2,
+      "max": 41.6,
+      "p25": 4.7,
+      "p75": 7.8,
+      "total": 2381.1
+    },
+    "PoleVault": {
+      "count": 519,
+      "mean": 7.24,
+      "median": 6.4,
+      "min": 0.6,
+      "max": 33.9,
+      "p25": 5.1,
+      "p75": 8.8,
+      "total": 3757.6
+    },
+    "LongJump": {
+      "count": 305,
+      "mean": 7.372,
+      "median": 7.1,
+      "min": 1.9,
+      "max": 17.1,
+      "p25": 5.2,
+      "p75": 9.4,
+      "total": 2248.6
+    },
+    "HammerThrow": {
+      "count": 441,
+      "mean": 7.459,
+      "median": 7.1,
+      "min": 1.1,
+      "max": 40.7,
+      "p25": 5.7,
+      "p75": 8.4,
+      "total": 3289.4
+    },
+    "GolfSwing": {
+      "count": 67,
+      "mean": 8.64,
+      "median": 4.2,
+      "min": 0.5,
+      "max": 90.5,
+      "p25": 3.1,
+      "p75": 7.15,
+      "total": 578.9
+    },
+    "CleanAndJerk": {
+      "count": 140,
+      "mean": 11.901,
+      "median": 8.75,
+      "min": 1.7,
+      "max": 118.1,
+      "p25": 6.05,
+      "p75": 13.625,
+      "total": 1666.1
+    }
+  },
+  "long_classes": [
+    "CleanAndJerk",
+    "GolfSwing",
+    "HammerThrow",
+    "HighJump",
+    "JavelinThrow",
+    "LongJump",
+    "PoleVault",
+    "Shotput",
+    "ThrowDiscus"
+  ],
+  "short_classes": [
+    "BaseballPitch",
+    "BasketballDunk",
+    "Billiards",
+    "CliffDiving",
+    "CricketBowling",
+    "CricketShot",
+    "Diving",
+    "FrisbeeCatch",
+    "SoccerPenalty",
+    "TennisSwing",
+    "VolleyballSpiking"
+  ]
+}
